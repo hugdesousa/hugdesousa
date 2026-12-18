@@ -8,4 +8,6 @@ Software developer at [Explorance](https://explorance.com). B.Sc. in Computer Sc
 - [WebTV](https://github.com/hugdesousa/IFT2935): video sharing desktop app built around a relational database design. Python, SQL Server.
 - [University Library](https://github.com/hugdesousa/university-library): library management app with an admin dashboard. Next.js, Drizzle, PostgreSQL.
 
+Coursework projects are in [hugdesousa-udem](https://github.com/hugdesousa-udem).
+
 **Tools:** TypeScript, Python, Java, React, Next.js, PostgreSQL
