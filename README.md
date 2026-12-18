@@ -3,6 +3,7 @@
 Software developer at [Explorance](https://explorance.com)
 
 B.Sc. in Computer Science from [Université de Montréal](https://www.umontreal.ca/)
+
 Coursework projects are in [hugdesousa-udem](https://github.com/hugdesousa-udem).
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
