@@ -18,8 +18,8 @@
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**Helpr**](https://github.com/hugdesousa/helpr) | Mise en relation entre clients et professionnels de services à domicile : réservation, messagerie en temps réel, assistant IA | Next.js, PostgreSQL, Gemini, FastAPI |
-| [**WebTV**](https://github.com/hugdesousa/webtv) | Application de partage de vidéos reposant sur une base de données relationnelle complète | Python, Tkinter, SQL Server |
+| [**Helpr**](https://github.com/hugdesousa/IFT3150) | Mise en relation entre clients et professionnels de services à domicile : réservation, messagerie en temps réel, assistant IA | Next.js, PostgreSQL, Gemini, FastAPI |
+| [**WebTV**](https://github.com/hugdesousa/IFT2935) | Application de partage de vidéos reposant sur une base de données relationnelle complète | Python, Tkinter, SQL Server |
 | [**University Library**](https://github.com/hugdesousa/university-library) | Gestion de bibliothèque universitaire avec interface d'administration | Next.js, Drizzle, PostgreSQL |
 
 🎓 Mes projets de cours sont regroupés dans [**hugdesousa-udem**](https://github.com/hugdesousa-udem).
